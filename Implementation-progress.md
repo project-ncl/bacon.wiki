@@ -7,7 +7,7 @@
 - [ ] GroupConfigCli.java
 - [x] ProductCli.java
 - [x] ProductMilestoneCli.java
-- [ ] ProductReleaseCli.java
+- [x] ProductReleaseCli.java
 - [x] ProductVersionCli.java
 - [x] ProjectCli.java
 - [ ] ScmRepositoryCli.java
