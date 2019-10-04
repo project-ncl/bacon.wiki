@@ -6,7 +6,7 @@
 - [ ] GroupBuildCli.java
 - [ ] GroupConfigCli.java
 - [x] ProductCli.java
-- [ ] ProductMilestoneCli.java
+- [x] ProductMilestoneCli.java
 - [ ] ProductReleaseCli.java
 - [x] ProductVersionCli.java
 - [x] ProjectCli.java
