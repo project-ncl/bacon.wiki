@@ -3,7 +3,6 @@
 - [ ] BuildCli.java
 - [ ] BuildConfigCli.java
 - [x] EnvironmentCli.java
-- [ ] GenerateToolsCli.java
 - [ ] GroupBuildCli.java
 - [ ] GroupConfigCli.java
 - [x] ProductCli.java
