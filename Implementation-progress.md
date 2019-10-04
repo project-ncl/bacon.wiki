@@ -9,6 +9,6 @@
 - [x] ProductCli.java
 - [ ] ProductMilestoneCli.java
 - [ ] ProductReleaseCli.java
-- [ ] ProductVersionCli.java
+- [x] ProductVersionCli.java
 - [x] ProjectCli.java
 - [ ] ScmRepositoryCli.java
