@@ -1,5 +1,5 @@
 - [x] ArtifactCli.java
-- [ ] BrewPushCli.java
+- [x] BrewPushCli.java
 - [ ] BuildCli.java
 - [ ] BuildConfigCli.java
 - [x] EnvironmentCli.java
