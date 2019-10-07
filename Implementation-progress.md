@@ -1,10 +1,10 @@
 - [x] ArtifactCli.java
 - [x] BrewPushCli.java
 - [ ] BuildCli.java
-- [ ] BuildConfigCli.java
+- [x] BuildConfigCli.java
 - [x] EnvironmentCli.java
 - [ ] GroupBuildCli.java
-- [ ] GroupConfigCli.java
+- [x] GroupConfigCli.java
 - [x] ProductCli.java
 - [x] ProductMilestoneCli.java
 - [x] ProductReleaseCli.java
