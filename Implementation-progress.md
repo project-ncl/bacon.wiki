@@ -10,4 +10,4 @@
 - [x] ProductReleaseCli.java
 - [x] ProductVersionCli.java
 - [x] ProjectCli.java
-- [ ] ScmRepositoryCli.java
+- [x] ScmRepositoryCli.java
