@@ -4,19 +4,19 @@ TODO
 
 # build-config format
 
-## Use a specific brew tag suffix
+## Use a specific brew tag prefix
 This is done by specifying in your `build-config.yaml`:
 ```yaml
 ...
 version: 1.0.0
 group: test boo
-brewTagSuffix: fb-1.0-pnc
+brewTagPrefix: fb-1.0-pnc
 builds:
   - ...
 ```
 
-if the brewTagSuffix is null, the product version is not updated with
-the brew tag suffix. Note that the product version has a brew tag suffix
+if the brewTagPrefix is null, the product version is not updated with
+the brew tag prefix. Note that the product version has a brew tag prefix
 generated automatically by default. This provides a way to override that
 value.
 
