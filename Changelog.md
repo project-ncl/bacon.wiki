@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `bacon pnc group-config show-latest-build` command
 - [NCLSUP-109] Fix Bacon/PiG stuck at trying to check if branch updated
 - Lots of code cleanups / closing resources by @dwalluck :)
+- [NCL-6018] Download logs even when build successful to make addons happy again
 
 ### Fixed
 
