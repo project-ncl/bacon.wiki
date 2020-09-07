@@ -23,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix how we grab the Git reference for a tag in PiG during branch modification check
 - [NCL-6022] Rename executionRoot to 'brewBuildName', the new name in PNC 2.0
 - Lots of code cleanups / closing resources by @dwalluck :)
+- Fix how we regenerate the access token in Bacon using refresh token. If the refresh token is expiring soon, get a new set of access/refresh token instead of trying to refresh
 
 ## [2.0.1] - 2020-08-28
 ### Added
