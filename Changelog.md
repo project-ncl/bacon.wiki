@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.0.2] - Unreleased
+## [2.0.2] - 2020-09-07
 ### Added
 - `bacon pnc whoami` command
 - `bacon pnc group-config show-latest-build` command
