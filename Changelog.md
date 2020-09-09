@@ -13,10 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 ## [2.0.3] - UNRELEASED
 ### Added
--
+- [NCL-5974] Ported from aesh CLI framework to picocli
 
 ### Fixed
 - [NCLSUP-119] Fix bug in checking if a branch is modified during PiG run phase. We were grabbing the scm revision commit id instead of the tag
+- Maven repo generation and quarkus dependency analyzer fixes
 
 ## [2.0.2] - 2020-09-07
 ### Added
