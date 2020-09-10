@@ -8,12 +8,15 @@ The basic structure of a build-config.yaml looks as follows:
 
 ```yaml
 # PNC part
+# PNC product part
 product:
   name: test-product
   abbreviation: tp
 version: 1.0.0
 milestone: DR1
 group: Test Product 1.0-all
+
+# PNC builds part
 defaultBuildParameters:
   project: test-project
   environmentId: 1
@@ -50,7 +53,7 @@ The `version` specifies the product version we are building for, and the `milest
 
 **TODO**: talk about automatic generation of milestone versions with `--releaseStorageUrl`
 
-Finally the `group` is the group config where all the builds defined are grouped together. It is highly recommended to make the group name unique to the version being built. For example, if the `version` is 1.0.0, then the group name is: `my-beautiful-product-1.0.0`. To make this easier, consider using [YAML variables](#usage-of-yaml-variables)
+Finally the `group` is the group config where all the builds defined are grouped together. It is highly recommended to make the group name unique to the version being built. For example, if the `version` is 1.0.0, then the group name is: `my-beautiful-product-1.0.0`. To make this easier, consider using [YAML variables](#usage-of-yaml-variables). The group config is automatically linked to the product version.
 
 ```yaml
 ...
