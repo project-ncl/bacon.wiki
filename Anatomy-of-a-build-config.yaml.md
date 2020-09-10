@@ -1,6 +1,6 @@
 # !!! THIS IS A DRAFT !!!
 
-The build-config.yaml is broken down into 2 big groups: the PNC part and the generation part. The PNC part consists on the configuration on how your builds are performed. Once the builds are done, that information is then fed into the generation part to product repository, javadoc, sources, license zips.
+The build-config.yaml is broken down into 2 big groups: the PNC part and the generation part. The PNC part consists of the configuration on how your builds are performed. Once the builds are done, that information is then fed into the generation part to produce maven repository, javadoc, sources, license zips.
 
 The basic structure of a build-config.yaml looks as follows:
 
