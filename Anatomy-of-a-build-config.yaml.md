@@ -61,10 +61,13 @@ group: my-beautiful-product-1.0.0
 ```
 
 ### defaultBuildParameters and builds
+TODO
 
 ## Generation part
 ### Output prefixes
-
+TODO
 ### Flow
+TODO
 
 ## Usage of YAML variables
+TODO
