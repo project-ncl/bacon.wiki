@@ -1,6 +1,8 @@
 # !!! THIS IS A DRAFT !!!
 
-The build-config.yaml is broken down into 2 big groups: the PNC part and the generation part. The PNC part consists of the configuration on how your builds are performed. Once the builds are done, that information is then fed into the generation part to produce maven repository, javadoc, sources, license zips.
+**_Unless specified otherwise, all the keys specified in the yaml are required._**
+
+The build-config.yaml is broken down into 2 big categories: the PNC part and the generation part. The PNC part consists of the configuration on how your builds are performed. Once the builds are done, that information is then fed into the generation part to produce maven repository, javadoc, sources, license zips.
 
 The basic structure of a build-config.yaml looks as follows:
 
@@ -9,8 +11,6 @@ The basic structure of a build-config.yaml looks as follows:
 product:
   name: test-product
   abbreviation: tp
-  stage: GA
-  issueTrackerUrl: http://example.com
 version: 1.0.0
 milestone: DR1
 group: Test Product 1.0-all
@@ -35,3 +35,36 @@ flow:
   javadocGeneration:
     strategy: IGNORE
 ```
+
+## PNC part
+### Product, version, milestone, group
+The product section describes the product that the builds belong. One example of a product is EAP.
+
+```
+product:
+  name: my-beautiful-product
+  abbreviation: mbp
+```
+
+The `version` specifies the product version we are building for, and the `milestone` represents the 'step' at which we are in the version. A typical milestone value is DR1, DR2, etc or ER1, ER2 etc. The combination of the version and milestone forms the full release name of the product: e.g 1.0.0.CR1.
+
+**TODO**: talk about automatic generation of milestone versions with `--releaseStorageUrl`
+
+Finally the `group` is the group config where all the builds defined are grouped together. It is highly recommended to make the group name unique to the version being built. For example, if the `version` is 1.0.0, then the group name is: `my-beautiful-product-1.0.0`. To make this easier, consider using [YAML variables](#usage-of-yaml-variables)
+
+```yaml
+...
+version: 1.0.0
+milestone: DR1
+group: my-beautiful-product-1.0.0
+...
+```
+
+### defaultBuildParameters and builds
+
+## Generation part
+### Output prefixes
+
+### Flow
+
+## Usage of YAML variables
