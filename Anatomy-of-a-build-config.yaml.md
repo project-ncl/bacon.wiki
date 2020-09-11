@@ -18,7 +18,7 @@ brewTagPrefix: fb-1.0-pnc # Optional
 group: Test Product 1.0-all
 
 # PNC builds part
-defaultBuildParameters:
+defaultBuildParameters: # Optional: shared between all builds
   project: test-project
   environmentId: 1
   buildScript: mvn clean deploy -DskipTests
@@ -38,6 +38,8 @@ flow:
     strategy: IGNORE
   javadocGeneration:
     strategy: IGNORE
+  sourcesGeneration: # Optional
+    strategy: GENERATE
 ```
 
 ## PNC part
