@@ -14,6 +14,7 @@ product:
   abbreviation: tp
 version: 1.0.0
 milestone: DR1
+brewTagPrefix: fb-1.0-pnc # Optional
 group: Test Product 1.0-all
 
 # PNC builds part
@@ -40,7 +41,7 @@ flow:
 ```
 
 ## PNC part
-### Product, version, milestone, group
+### Product, version, milestone, brewTagPrefix, group
 The product section describes the product that the builds belong. One example of a product is EAP.
 
 ```
@@ -48,10 +49,11 @@ product:
   name: my-beautiful-product
   abbreviation: mbp
 ```
-
 The `version` specifies the product version we are building for, and the `milestone` represents the 'step' at which we are in the version. A typical milestone value is DR1, DR2, etc or ER1, ER2 etc. The combination of the version and milestone forms the full release name of the product: e.g 1.0.0.CR1.
 
 **TODO**: talk about automatic generation of milestone versions with `--releaseStorageUrl`
+
+The `brewTagPrefix` is an **optional** key that you can use to override the default generated brew tag prefix associated with a product version. The key is used to specify to which Brew tag all the builds should go when the milestone is closed.
 
 Finally the `group` is the group config where all the builds defined are grouped together. It is highly recommended to make the group name unique to the version being built. For example, if the `version` is 1.0.0, then the group name is: `my-beautiful-product-1.0.0`. To make this easier, consider using [YAML variables](#usage-of-yaml-variables). The group config is automatically linked to the product version.
 
