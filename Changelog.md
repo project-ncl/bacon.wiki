@@ -21,6 +21,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Maven repo generation and quarkus dependency analyzer fixes
 - Improved handling of errors and more tests
 
+### Removed
+- [NCL-6048] Remove --skipRepo from bacon pig
+
 ## [2.0.2] - 2020-09-07
 ### Added
 - `bacon pnc whoami` command
