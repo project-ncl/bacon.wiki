@@ -68,7 +68,83 @@ group: my-beautiful-product-1.0.0
 ```
 
 ### defaultBuildParameters and builds
-TODO
+The builds section describes the list of build configurations to use to perform builds. If most / all build configurations share the same attributes (e.g environmentId, builder pod size etc), then you can specify those values in the `defaultBuildParameters` section to reduce repetition.
+
+```yaml
+...
+builds:
+- name: <name of build config>
+  project: <project name>
+  description: <description> # Optional
+
+  buildScript: <build script: mvn clean deploy>
+  buildType: MVN # Specify whether it's MVN, GRADLE, NPM
+
+  scmUrl: <scm URL> # Either specify scmUrl or externalScmUrl
+  externalScmUrl: <external Scm URL> # Either specify scmUrl or externalScmUrl
+
+  scmRevision: <scm revision>
+
+  environmentId: <id> # Either specify environmentId or systemImageId
+  systemImageId: <system image id> # Either specify environmentId or systemImageId
+
+  dependencies: # Optional: specify which builds need to be done before this one. The build must also be part of the 'builds' list in the YAML
+  - <dependency 1 by name>
+  - <dependency 2 by name>
+  
+  buildPodMemory: <number> # Optional: use if you want to override the default memory inside a builder pod. e.g buildPodMemory: 6
+  alignmentParameters: <alignment parameters> # Optional: if you want to add parameters to the alignment invocation
+  extraRepositories: # Optional: use if you want your build to connect to more Maven repositories
+  - http://custom.repository
+
+  brewBuildName: <brew build name> # Optional: if you wish to push the build to an alternate brew tag
+...
+```
+
+As you noticed, there's quite a lot of key/values to specify! If most of your builds use, say, the same `buildType`, you can just specify it in the `defaultBuildParameters` section and not in any of the builds:
+```yaml
+...
+defaultBuildParameters:
+  buildType: MVN
+builds:
+- name: awesome-build
+  project: awesome-project
+```
+
+If another build specifies its own `buildType`, then this overrides the default. Any key/value that you specify for a build can also be specified in the `defaultBuildParameters` section.
+
+#### scmUrl v/s externalScmUrl
+You'll notice that in the YAML above, you can specify either `scmUrl`, or `externalScmUrl`. For most (all?) cases, you'd just need to specify the `scmUrl` (We may deprecate `externalScmUrl` in the future). The `externalScmUrl` describes the external source of the build (e.g the Github link of the project) whereas nowadays the `scmUrl` can be used to describe both the external, and the internal source of the build.
+
+If the `scmUrl` points to an internal url, it should be in the format:
+```yaml
+builds:
+- name: something
+  scmUrl: git+ssh://<internal git server>/<repo>.git
+...
+```
+
+If the `scmUrl` points to an external url, it should simply use the anonymous Git link:
+```yaml
+builds:
+- name: something
+  scmUrl: https://<external git server>/<repo>.git
+```
+
+#### environmentId v/s systemImageId
+
+The build environment used for builds has a unique id and system image id.
+
+We allow the user to specify the build environment using either `environmentId` or the `systemImageId`. `environmentId` refers to the exact id of the build environment as stored in the PNC database. This is what we traditionally use, but it is problematic since the ids are different between PNC servers (Devel, Stage, Prod), which makes the `build-config.yaml` not very portable between PNC servers.
+
+The `systemImageId` in contrast, is the same between different PNC servers and should be used if portability is a concern. To get the `environmentId` or the `systemImageId` of the build image, simply run:
+
+```
+bacon pnc environment list
+```
+
+### Best practices for the naming of builds
+We recommend that each build configuration's name uses the format "\<project name\>-\<version being built\>" or "\<GroupId\>-\<ArtifactId\>-\<version\>". This allows you to more easily build different versions of the project without having to edit the same build configuration.
 
 ## Generation part
 ### Output prefixes
