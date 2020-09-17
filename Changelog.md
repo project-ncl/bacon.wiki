@@ -11,7 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 ### Deprecated
 ### Fixed
-## [2.0.3] - UNRELEASED
+## [2.1.2] - UNRELEASED
+
+## [2.1.1] - 2020-09-17
 ### Added
 - [NCL-5974] Ported from aesh CLI framework to picocli
 
