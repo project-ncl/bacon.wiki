@@ -12,6 +12,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 ## [2.1.2] - UNRELEASED
+### Added
+- Enable tailtip widget in Bacon console
+
+### Fixed
+
+### Removed
 
 ## [2.1.1] - 2020-09-17
 ### Added
