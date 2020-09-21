@@ -30,9 +30,9 @@ outputPrefixes:
   releaseFile: rhempty
   releaseDir: rhempty
 flow:
-  licensesGeneration:
-    strategy: IGNORE
   repositoryGeneration:
+    strategy: IGNORE
+  licensesGeneration:
     strategy: IGNORE
   javadocGeneration:
     strategy: IGNORE
@@ -158,7 +158,69 @@ The `releaseFile` is used as the prefix for the zips produced in the generation 
 When unzipped, the content of the data will be under the folder name: `releasedir-<fullVersion>-maven-repository`. The `releaseDir` specifies the name of the folder prefix inside the zip.
 
 ### Flow
-TODO
+```yaml
+flow:
+  repositoryGeneration:
+    strategy: IGNORE
+  licensesGeneration: # Optional: default is IGNORE
+    strategy: IGNORE
+    sourceBuild: <build name> # Optional: used when strategy is DOWNLOAD: same name as specified in the build-config.yaml
+    sourceArtifact: <regex filename of license from <build name> # Optional: used when strategy is DOWNLOAD
+  javadocGeneration:
+    strategy: IGNORE
+    sourceBuild: <build name> # Optional: used when strategy is DOWNLOAD: same name as specified in the build-config.yaml
+    sourceArtifact: <regex filename of license from <build name> # Optional: used when strategy is DOWNLOAD
+  sourcesGeneration: # Optional: default is GENERATE
+    strategy: GENERATE
+```
+The flows describe the implementation on how the license, repository, javadoc, and sources generation are to be performed. The choice of the implementation depends on the requirements of your product.
+
+The `sourcesGeneration` by default is set to `GENERATE`.
+
+#### Maven Repository generation
+Strategy options are:
+- IGNORE
+- GENERATE
+- DOWNLOAD
+- BUILD_CONFIGS
+- BUILD_GROUP
+- MILESTONE
+
+#### licenses generation
+Strategy options are:
+- IGNORE (default)
+- GENERATE
+- DOWNLOAD
+
+The `IGNORE` strategy won't produce any license zips.
+
+The `GENERATE` strategy generates the license information based on the artifacts in the builds. It requires that the repository generation is **not** ignored.
+
+The `DOWNLOAD` strategy assumes that the license information for all the builds is already provided inside an artifact produced by a specific build. To use it, you also need to specify the `sourceBuild` and the `sourceArtifact`. The artifact will be repackaged into the final zip. The `sourceBuild` is actually the name of one of the build configs listed in the `build-config.yaml`. The `sourceArtifact` is the **regex** for the ***filename*** of the artifact containing the license information. A partial match for the `sourceArtifact` is sufficient.
+
+Example:
+```yaml
+flow:
+  licensesGeneration:
+    strategy: DOWNLOAD
+    sourceBuild: empty-1.0.0
+    sourceArtifact: empty-licenses-1.0.0
+```
+
+#### Javadoc generation
+Strategy options are:
+- IGNORE
+- GENERATE
+- DOWNLOAD
+
+The `DOWNLOAD` strategy is identical to that of the license generation, except that we specify the artifact which contains all the javadocs.
+
+#### Sources generation
+Strategy options are:
+- IGNORE
+- GENERATE (default)
+- GENERATE_EXTENDED
+- GENERATE_SELECTED
 
 ## Usage of YAML variables
 TODO
