@@ -145,8 +145,18 @@ bacon pnc environment list
 We recommend that each build configuration's name uses the format "\<project name\>-\<version being built\>" or "\<GroupId\>-\<ArtifactId\>-\<version\>". This allows you to more easily build different versions of the project without having to edit the same build configuration.
 
 ## Generation part
+The generation section produces maven repository, javadocs, sources zips. The path where the zips are produced in in `target/<product>-<fullVersion>/`.
+
 ### Output prefixes
-TODO
+```yaml
+outputPrefixes:
+  releaseFile: releasefile
+  releaseDir: releasedir
+```
+The `releaseFile` is used as the prefix for the zips produced in the generation part. Using the example above, the maven repository zip location will be `target/<product>-<fullVersion>/releasefile-<fullVersion>-maven-repository.zip`.
+
+When unzipped, the content of the data will be under the folder name: `releasedir-<fullVersion>-maven-repository`. The `releaseDir` specifies the name of the folder prefix inside the zip.
+
 ### Flow
 TODO
 
