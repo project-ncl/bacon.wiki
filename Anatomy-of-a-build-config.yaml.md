@@ -1,5 +1,3 @@
-# !!! THIS IS A DRAFT !!!
-
 **_Unless specified otherwise, all the keys specified in the yaml are required._**
 
 The build-config.yaml is broken down into 2 big categories: the PNC part and the generation part. The PNC part consists of the configuration on how your builds are performed. Once the builds are done, that information is then fed into the generation part to produce maven repository, javadoc, sources, license zips.
