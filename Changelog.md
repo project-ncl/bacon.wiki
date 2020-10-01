@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enable tailtip widget in Bacon console
 
 ### Fixed
+- Brew push fix where it could only push 2 builds to Brew at a time
 
 ### Removed
 
