@@ -14,9 +14,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.2] - UNRELEASED
 ### Added
 - Enable tailtip widget in Bacon console
+- [NCL-5982] validation of build-config.yaml (pig)
+
 
 ### Fixed
 - Brew push fix where it could only push 2 builds to Brew at a time
+- [NCL-6060] NullPointerException when generating the addons with bacon pig
+- Set default javadoc generation to IGNORE
+- [NCL-6061] Log warning instead of throwing exception when filling brew data
+- [NCL-6097] bacon is missing possibility to set a milestone as current
+- Fix newlines in picocli output
+- [NCL-6054] Close PNC clients used by PiG
 
 ### Removed
 
