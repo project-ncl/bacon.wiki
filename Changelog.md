@@ -11,7 +11,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 ### Deprecated
 ### Fixed
-## [2.1.2] - UNRELEASED
+## [2.1.3] - UNRELEASED
+### Added
+
+### Fixed
+
+### Removed
+
+## [2.1.2] - 2020-10-05
 ### Added
 - Enable tailtip widget in Bacon console
 - [NCL-5982] validation of build-config.yaml (pig)
