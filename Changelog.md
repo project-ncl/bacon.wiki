@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 ## [2.1.3] - UNRELEASED
 ### Added
+- [NCL-5980] Check for >0 build configs and builds when generating maven repo
 
 ### Fixed
 
@@ -22,7 +23,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Enable tailtip widget in Bacon console
 - [NCL-5982] validation of build-config.yaml (pig)
-
 
 ### Fixed
 - Brew push fix where it could only push 2 builds to Brew at a time
