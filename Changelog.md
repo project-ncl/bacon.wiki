@@ -11,13 +11,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 ### Deprecated
 ### Fixed
-## [2.1.3] - UNRELEASED
+
+## [2.1.4] - UNRELEASED
 ### Added
 - [NCL-5980] Check for >0 build configs and builds when generating maven repo
+### Fixed
+-
+### Changed
+-
+
+## [2.1.3] - 2020-10-08
+### Added
+- Offliner manifest file generation from @akoufoudakis 
 
 ### Fixed
+- [NCL-6155] Provide alternative impl of ConsoleLogger so that all logs are controlled by slf4j
 
-### Removed
+### Changed
+- [NCLSUP-161] Default max download attempts is now 5, with a max exponential backoff of 30 seconds
 
 ## [2.1.2] - 2020-10-05
 ### Added
