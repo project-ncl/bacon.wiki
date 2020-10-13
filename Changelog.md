@@ -16,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - [NCL-5980] Check for >0 build configs and builds when generating maven repo
 ### Fixed
--
+- [NCL-6170] Bacon list command for builds is ignoring some arguments
 ### Changed
 -
 
