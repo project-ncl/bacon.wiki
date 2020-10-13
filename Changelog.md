@@ -14,6 +14,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.1.5] - UNRELEASED
 ### Added
+- [NCL-6110] Print status of brew push on stdout
+
 ### Fixed
 ### Changed
 
