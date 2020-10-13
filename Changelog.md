@@ -15,10 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.4] - UNRELEASED
 ### Added
 - [NCL-5980] Check for >0 build configs and builds when generating maven repo
+- [CPAAS-976] Allow Bacon to be installed in an arbitrary location
 ### Fixed
 - [NCL-6170] Bacon list command for builds is ignoring some arguments
 ### Changed
--
+- [CPAAS-976] Output version of Bacon
 
 ## [2.1.3] - 2020-10-08
 ### Added
