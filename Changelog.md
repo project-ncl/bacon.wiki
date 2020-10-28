@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.5] - UNRELEASED
 ### Added
 - [NCL-6110] Print status of brew push on stdout
+* [NCL-5975] Added gh-pages website at https://project-ncl.github.io/bacon
 
 ### Fixed
 ### Changed
@@ -30,7 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.1.3] - 2020-10-08
 ### Added
-- Offliner manifest file generation from @akoufoudakis 
+- Offliner manifest file generation from @akoufoudakis
 
 ### Fixed
 - [NCL-6155] Provide alternative impl of ConsoleLogger so that all logs are controlled by slf4j
