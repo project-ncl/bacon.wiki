@@ -15,7 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.5] - UNRELEASED
 ### Added
 - [NCL-6110] Print status of brew push on stdout
-* [NCL-5975] Added gh-pages website at https://project-ncl.github.io/bacon
+- [NCL-5975] Added gh-pages website at https://project-ncl.github.io/bacon
+- [NCLSUP-171] Set vars in PiG from command line
 
 ### Fixed
 ### Changed
