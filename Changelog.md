@@ -12,7 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.1.5] - UNRELEASED
+## [2.1.6] UNRELEASED
+### Added
+### Fixed
+
+## [2.1.5] - 2020-11-19
 ### Added
 - [NCL-6110] Print status of brew push on stdout
 - [NCL-6026] Inform user list operations may take a while if started with no filters
