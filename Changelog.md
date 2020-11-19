@@ -15,13 +15,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.5] - UNRELEASED
 ### Added
 - [NCL-6110] Print status of brew push on stdout
+- [NCL-6026] Inform user list operations may take a while if started with no filters
+- New add on for the generation of offline manifests.
 - [NCL-5975] Added gh-pages website at https://project-ncl.github.io/bacon
 - [NCLSUP-171] Set vars in PiG from command line
 - [NCL-6200] Print pre-processed build-config.yaml
 - [NCL-6182] Add an option in build-config.yaml to specify an environment through environmentName
+- [NCL-6235] add warnings when using deprecated environments
 
 ### Fixed
-### Changed
+- Handle failure to create cache file directories by throwing exception
+- Fix for javadoc generation
+- [NCLSUP-178] Bacon pig source fails with NoSuchFileEx
+- [NCLSUP-198] IGNORE strategy is ignored when using pig run
 
 ## [2.1.4] - 2020-10-13
 ### Added
