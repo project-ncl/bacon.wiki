@@ -15,7 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.6] UNRELEASED
 ### Added
 ### Fixed
-
+- [NCLSUP-208] fix defaultBuildParameter environmentId overriding other environment values
 ## [2.1.5] - 2020-11-19
 ### Added
 - [NCL-6110] Print status of brew push on stdout
