@@ -12,13 +12,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.1.6] UNRELEASED
+## [2.1.6] - 2021-01-21
 ### Added
 - [NCLSUP-229] Add validation for build config name
+- Repository generation - add additionalRepo only if it is defined
+- Adding a version pattern instead of hard-coded versions for license check
 
 ### Fixed
 - [NCLSUP-208] fix defaultBuildParameter environmentId overriding other environment values
 - [NCLSUP-205] Bacon, null when setting default buildconfig values for arrays
+- [NCLSUP-244] release: only generate script+nvr list if data present
+- Stop source artifact downloads from retrying as they often do not exist
 
 ## [2.1.5] - 2020-11-19
 ### Added
