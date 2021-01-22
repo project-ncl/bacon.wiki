@@ -12,6 +12,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
+## [2.1.7] - UNRELEASED
+### Added
+-
+
+### Fixed
+-
+
 ## [2.1.6] - 2021-01-21
 ### Added
 - [NCLSUP-229] Add validation for build config name
