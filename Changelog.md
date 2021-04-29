@@ -12,12 +12,36 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.1.8] - UNRELEASED
+## [2.1.9] - UNRELEASED
 ### Added
--
+- [NCLSUP-306] Add option to disable color in output
+
+## [2.1.8] - 2021-04-14
+### Added
+- [NCL-6473] Print UI link to quick log access if group build fails 
 
 ### Fixed
-- [NCLSUP-264] Reduce bacon logging
+- Fixes and improvements in Quarkus community dependency analyzer
+- [NCLSUP-264] Reduce unnecessary logs
+- [NCLSUP-298] Indy use temporary hosted repo instead of a group
+- Provide user with more error details if running without verbose flag
+- Various logging fixes, reduction of logs and their severity
+
+### Removed
+- [NCL-6464] Timestamp temporary builds are no longer supported 
+
+## [2.1.7] - 2021-02-19
+### Added
+- Add exclusionSourceBuilds list field to ignore specified projects in the BUILD_GROUP repository generation strategy
+- [NCL-6328] Add validations for pig resources and regex 
+- [NCL-6080] Use the new scope = INHERIT feature on Command 
+
+### Fixed
+- [NCL-6328] Properly escape '.' for license regexp
+- [MMENG-1127] When response from our HTTP client is 404, don't do further retries.
+
+### Removed
+- [NCL-6080] Remove custom jline code after picocli 4.6 update
 
 ## [2.1.6] - 2021-01-21
 ### Added
