@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.9] - UNRELEASED
 ### Added
 - [NCLSUP-306] Add option to disable color in output
+- RESOLVE_ONLY repository strategy - This new strategy takes the entry points of the artifacts/extensions of of the product which are supposed to be packaged in repository, resolves the artifact, resolves artifacts managed dependencies. It also takes care of the transitives and package them as well
 
 ## [2.1.8] - 2021-04-14
 ### Added
