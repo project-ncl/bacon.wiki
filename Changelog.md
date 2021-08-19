@@ -12,7 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.1.9] - UNRELEASED
+## [2.2.0] - UNRELEASED
+### Fixed
+- [NCLSUP-425] Add retries for the keycloak client
+
+## [2.1.9] - 2021-07-19
 ### Added
 - [NCLSUP-306] Add option to disable color in output
 - RESOLVE_ONLY repository strategy - This new strategy takes the entry points of the artifacts/extensions of of the product which are supposed to be packaged in repository, resolves the artifact, resolves artifacts managed dependencies. It also takes care of the transitives and package them as well
