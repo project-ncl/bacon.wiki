@@ -12,7 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.2.0] - UNRELEASED
+## [2.1.11] - UNRELEASED
+### Added
+- [NCL-5778] Add DA lookup command line
+
+## [2.1.10] - 2021-08-25
 ### Fixed
 - [NCLSUP-425] Add retries for the keycloak client
 
