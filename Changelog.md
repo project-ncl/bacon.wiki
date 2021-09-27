@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.11] - UNRELEASED
 ### Added
 - [NCL-5778] Add DA lookup command line
+- [NCL-6719] Created command to submit Deliverable analysis
+- [NCL-6720] Created command to list delivered artifacts
 
 ## [2.1.10] - 2021-08-25
 ### Fixed
