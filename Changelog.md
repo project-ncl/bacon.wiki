@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [NCL-6719] Created command to submit Deliverable analysis
 - [NCL-6720] Created command to list delivered artifacts
 - [NCL-6721] Add artifact usage command
+- [NCL-6714] Export a build-config into PiG format
 
 ## [2.1.10] - 2021-08-25
 ### Fixed
