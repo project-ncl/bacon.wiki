@@ -12,13 +12,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.1.11] - UNRELEASED
+## [2.1.12] - UNRELEASED
+### Added
+
+### Fixed
+- [NCLSUP-475] Don't retry when keycloak error is missing certificate
+
+## [2.1.11] - 2021-11-18
 ### Added
 - [NCL-5778] Add DA lookup command line
 - [NCL-6719] Created command to submit Deliverable analysis
 - [NCL-6720] Created command to list delivered artifacts
 - [NCL-6721] Add artifact usage command
 - [NCL-6714] Export a build-config into PiG format
+- [NCL-6722] Allow to get info on an artifact based on its gav rather than id
 
 ## [2.1.10] - 2021-08-25
 ### Fixed
