@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.1.12] - UNRELEASED
 ### Added
 - [NCL-5981] Add ability to provide a suffix for deliverables
+- Make excludeArtifacts work for "resolve only" resolution
 
 ### Fixed
 - [NCLSUP-475] Don't retry when keycloak error is missing certificate
