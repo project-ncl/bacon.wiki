@@ -12,6 +12,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
+## [2.3.0] - UNRELEASED
+### Added
+
+### Changed
+
+### Fixed
+
+
 ## [2.2.3] - 2022-06-24
 ### Added
 - License exception updates
