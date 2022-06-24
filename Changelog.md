@@ -12,19 +12,65 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.2.3] - xxx
+## [2.2.3] - 2022-06-24
+### Added
+- License exception updates
+
 ### Fixed
 - [NCLSUP-679] Bacon is excluding too many artifacts
+- [NCLSUP-671] Only add Maven dependencies that have redhat in the version
+- [NCL-7147] Honor the --jsonOutput flag for DA commands
 
-## [2.1.12] - UNRELEASED
+## [2.2.2] - 2022-05-30
 ### Added
-- [NCL-5981] Add ability to provide a suffix for deliverables
-- Make excludeArtifacts work for "resolve only" resolution
-- runtimeDependenciesToAlignTree addOn added
-- Make excludeArtifacts work with file names based on GAPVC instead of just GAPV, will work on all repo strategies, the classifier part is optional on the excludeArtifacts formatting
+- [NCLSUP-624] Allow commands to not require releaseStorageUrl
+- Give user information what status build failed with
+- [NCL-7040 & NCL-7093] Add option to set alignment preference for temporary build from build-config.yaml
 
 ### Fixed
+- Fix licenses generator dependency issue
+- Fix for excludeArtifacts on PiG maven repo generation as classifier was ignored
+- Skip python test when skipTests is on
+
+## [2.2.1] - 2022-04-28
+### Added
+Add parameters.resolveIncludes and parameters.resolveExcludes for RESOLVE_ONLY zip repo generation strategy
+
+### Fixed
+Improve description and explain what dry-run option means
+
+## [2.2.0] - 2022-04-12
+**Breaking change in this release!!! Java 11 now required**
+
+### Added
+- Support for DependencyAnalysis commands
+  - [NCL-5778] Implement DA Lookup commands
+  - Add DA blocklist commands 
+  - Add DA report commands
+- [NCL-6682] Improve BUILD_CONFIGS maven repo target to include a filter
+- [NCLSUP-470] Add bacon_test.py
+- [NCL-6239] Bacon output with URLS
+- [NCL-5973] Add option to be strict for source jars
+- [NCL-5981] Add ability to provide a suffix for deliverables
+- [NCL-6936] Add option to set generic parameter
+- [NCL-6917] Add dry-run option
+- Add camel addon for build-from-source statistics (RuntimeDependenciesToAlignTree)
+
+### Fixed
+- Improvements to Quarkus community analyzer
+- [NCLSUP-469] Add checksum check for downloaded bacon jar 
+- Print the correct installed version if custom version specified
+- Clear Indy.class mock at the end of the ResolveOnlyRepositoryTest
+- Remove unnecessary temporary build log
 - [NCLSUP-475] Don't retry when keycloak error is missing certificate
+- Fix check for correct gav formatting
+- [NCLSUP-609] Improve pig cancel behavior
+- CPAAS-1521 Ensure empty releaseStorageUrl parameter is detected
+
+### Changed
+- [NCL-5983] Deprecate external scm url
+- [NCL-6786] Migrate bacon to java 11
+- Make excludeArtifacts for resolve only resolution
 
 ## [2.1.11] - 2021-11-18
 ### Added
