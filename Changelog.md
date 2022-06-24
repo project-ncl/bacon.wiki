@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
+## [2.2.3] - xxx
+### Fixed
+- [NCLSUP-679] Bacon is excluding too many artifacts
+
 ## [2.1.12] - UNRELEASED
 ### Added
 - [NCL-5981] Add ability to provide a suffix for deliverables
