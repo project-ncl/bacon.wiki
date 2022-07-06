@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [2.3.0] - UNRELEASED
 ### Added
+- [NCL-7146] Allow lookup of DA alignment versions via a filename
 
 ### Changed
 
