@@ -12,13 +12,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Deprecated
 ### Fixed
 
-## [2.3.0] - UNRELEASED
+## [2.3.1] - UNRELEASED
 ### Added
-- [NCL-7146] Allow lookup of DA alignment versions via a filename
+- [NCLSUP-690] Add option for --skipAddon for pig cli
 
-### Changed
+## [2.3.0] - 2022-07-19
+### Added
+- New security scanning service (PSSaaS) added as addon into bacon
+- [NCL-7146] Allow lookup of DA alignment versions via a filename
+- Add bannedArtifacts parameter to RESOLVE_ONLY repo generation strategy
+- Allow RESOLVE_ONLY repo generation against multiple BOMs
+- Add resolveArtifacts parameter of RESOLVE_ONLY
 
 ### Fixed
+- [NCL-7146] Order the DA lookup result based on input
 
 
 ## [2.2.3] - 2022-06-24
