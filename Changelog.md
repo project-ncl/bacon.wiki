@@ -17,7 +17,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - [NCLSUP-690] Add option for --skipAddon for pig cli
 - Add saveBuildLogsLocally addon
 - Add findTransitiveDuplicateArtifactsInDepTree addon
-- Added --skipJsonOutput which if set turns off all the JSON output at the end of the PiG run, default is still how it was
 
 ## [2.3.0] - 2022-07-19
 ### Added
