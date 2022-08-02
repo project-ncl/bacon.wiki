@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [2.3.1] - UNRELEASED
 ### Added
 - [NCLSUP-690] Add option for --skipAddon for pig cli
+- Add saveBuildLogsLocally addon
+- Add findTransitiveDuplicateArtifactsInDepTree addon
 
 ## [2.3.0] - 2022-07-19
 ### Added
